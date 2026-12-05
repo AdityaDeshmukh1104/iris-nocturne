@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#120c18"><meta name="description" content="Discover Iris Nocturne, a violet-glass extrait de parfum by Maison Orve. Explore the notes, the blending bench, and the sculpted flacon in interactive 3D.">
+<title>Iris Nocturne — Maison Orve</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%232a192e'/%3E%3Ctext x='32' y='48' text-anchor='middle' font-family='serif' font-size='50' fill='%23ece3ed'%3EO%3C/text%3E%3C/svg%3E">
+<link rel="preload" as="image" href="assets/night.jpg"><link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script><script defer src="assets/three.min.js"></script><script defer src="assets/studio-light.js"></script><script defer src="specimens.js"></script><script defer src="perfume-process.js"></script><script defer src="bottle.js"></script></head>
+<body>
+<a class="skip" href="#sillage">Skip to interactive bottle</a>
+<main id="journey">
+<div class="stage">
+  <div class="sets" aria-hidden="true">
+    <div class="set night"></div>
+    <div class="set pepper"></div>
+    <div class="set iris"></div>
+    <div class="set wood"></div>
+    <div class="set infusion"></div>
+    <div class="set blend"></div>
+    <div class="set pour"></div>
+    <div class="set glass"></div>
+    <div class="set studio"></div>
+    <div class="set sillage"></div>
+  </div>
+  <div class="stage-vignette" aria-hidden="true"></div>
+  <div class="stage-grain" aria-hidden="true"></div>
+  <div class="pointer-light" aria-hidden="true"></div>
+  <div class="bottle-track"><div id="viewer"></div></div>
+
+  <header>
+    <a class="brand" href="#fragrance">Maison Orve</a>
+    <span class="house">Haute Parfumerie</span>
+    <a class="notebook-link" href="#architecture">Notes</a>
+    <a class="notebook-link" href="#notebook">Field notes</a>
+    <button id="menu" aria-expanded="false" aria-controls="chapters">Chapters <i aria-hidden="true"></i></button>
+  </header>
+  <nav id="chapters" aria-label="Chapters" hidden></nav>
+
+  <div class="stories">
+    <section class="story active" aria-labelledby="title">
+      <div class="eyebrow">Extrait de parfum &middot; 32%</div>
+      <h1 id="title">Iris<br><em>Nocturne</em></h1>
+      <p>A violet iris gathered at dusk. Crushed pink pepper opens the air before Florentine orris and warm sandalwood settle into skin.</p>
+      <div class="chapter-meta"><span>Grasse &middot; Batch 04</span><span>12-Week Maceration</span></div>
+      <a class="start" href="#notes">Begin the study <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section class="story right">
+      <div class="eyebrow">Chapter II &middot; The opening</div>
+      <h2>Pink<br><em>pepper.</em></h2>
+      <p>A cluster of rosy berries holds the first breath. Crushed between thumb and forefinger, their dry papery shells release a bright, citrus-spiced spark.</p>
+      <div class="chapter-meta"><span>Réunion Island</span><span>CO₂ Supercritical Extract</span></div>
+    </section>
+
+    <section class="story">
+      <div class="eyebrow">Chapter III &middot; The heart</div>
+      <h2>Under<br><em>the iris.</em></h2>
+      <p>The iris lends its twilight colour to the glass. Beneath the ruffled petals, aged rhizomes yield orris butter—cool, suede-soft, like violet powder on heavy cotton paper.</p>
+      <div class="chapter-meta"><span>Iris Pallida · Florence</span><span>Aged 36 Months</span></div>
+    </section>
+
+    <section class="story right">
+      <div class="eyebrow">Chapter IV &middot; The dry down</div>
+      <h2>Warm<br><em>sandalwood.</em></h2>
+      <p>A pale curl of heartwood holds the final impression. Its milky, resinous warmth rounds the cool iris and draws the fragrance close to the pulse.</p>
+      <div class="chapter-meta"><span>Santalum Album</span><span>Steam-Distilled Heartwood</span></div>
+    </section>
+
+    <section class="story">
+      <div class="eyebrow">Chapter V &middot; The blending bench</div>
+      <h2>Drop by<br><em>drop.</em></h2>
+      <p>Glass pipettes measure ruby pepper, royal orris, and golden sandalwood into the borosilicate vessel—three botanical oils descending in slow, luminous drops.</p>
+      <div class="chapter-meta"><span>Precision Formulation</span><span>Raw Botanical Oils</span></div>
+    </section>
+
+    <section class="story right">
+      <div class="eyebrow">Chapter VI &middot; The blend</div>
+      <h2>A violet<br><em>current.</em></h2>
+      <p>Crimson, amber, and indigo fold around one another in quiet suspension, merging into a single deep amethyst concentrate left to rest in darkness.</p>
+      <div class="chapter-meta"><span>Cold Maceration</span><span>32% Extrait Concentrate</span></div>
+    </section>
+
+    <section class="story">
+      <div class="eyebrow">Chapter VII &middot; The pour</div>
+      <h2>Into<br><em>glass.</em></h2>
+      <p>The beaker tilts. A slender amethyst ribbon enters the open neck, filling the heavy-bottomed fluted flacon from its solid crystal pedestal upward.</p>
+      <div class="chapter-meta"><span>Hand-Filled Flacon</span><span>50 ml / 1.7 fl. oz.</span></div>
+    </section>
+
+    <section class="story">
+      <div class="eyebrow">Chapter VIII &middot; The glass study</div>
+      <h2>Light,<br><em>in relief.</em></h2>
+      <p>Deep vertical flutes fracture studio light into crisp violet lines. Above the cotton label, a mirror-black lacquered cap lifts cleanly from the silver atomizer.</p>
+      <div class="chapter-meta"><span>Sculpted Amethyst Glass</span><span>Piano-Black Cap</span></div>
+    </section>
+
+    <section class="story">
+      <div class="eyebrow">Chapter IX &middot; The first spray</div>
+      <h2>Iris<br><em>Nocturne</em></h2>
+      <p>The silver atomizer presses down. A weightless veil of violet mist opens in the air—crisp pepper first, then cool iris settling into velvet night.</p>
+      <div class="chapter-meta"><span>Micro-Mist Atomizer</span><span>Zero-Drip Press</span></div>
+    </section>
+
+    <section class="story">
+      <div class="eyebrow">Chapter X &middot; The sillage</div>
+      <h2>Past<br><em>midnight.</em></h2>
+      <p>Hours after the first mist, a luminous trail lingers—powdery orris and creamy sandalwood suspended in cool night air. Inspect the flacon from every angle.</p>
+      <div class="turn">
+        <button id="turn-left" aria-label="Turn bottle left">↶</button>
+        <button id="turn-right" aria-label="Turn bottle right">↷</button>
+        <button id="spray-now" class="action-pill" type="button">Press to spray</button>
+        <button id="toggle-cap" class="action-pill" type="button">Close cap</button>
+      </div>
+      <div class="story-links">
+        <a class="replay" href="#fragrance">Replay the journey</a>
+        <a class="replay next-read" href="#architecture">Explore the notes</a>
+      </div>
+    </section>
+  </div>
+
+  <div class="rail">
+    <div class="location"><span id="current">01</span><span class="total">/ 10</span><span id="scene-name">The fragrance</span></div>
+    <div class="markers" aria-label="Jump to a chapter"></div>
+    <span class="size">50 ml <b>·</b> Extrait de parfum</span>
+  </div>
+</div>
+<div class="anchors" aria-hidden="true">
+  <i id="fragrance"></i><i id="notes"></i><i id="heart"></i><i id="dry-down"></i>
+  <i id="infusion"></i><i id="blend"></i><i id="pour"></i><i id="glass"></i>
+  <i id="flacon"></i><i id="sillage"></i>
+</div>
+</main>
+
+<section class="architecture reveal" id="architecture" aria-labelledby="arch-title">
+  <div class="arch-header">
+    <div>
+      <p class="book-kicker">Olfactory architecture</p>
+      <h2 id="arch-title">How it unfolds<br><em>on skin.</em></h2>
+    </div>
+    <p class="arch-intro">Composed at 32% extrait concentration, Iris Nocturne moves unhurriedly from a sparkling spice opening to an intimate, twelve-hour woody-powdery trail.</p>
+  </div>
+
+  <div class="pyramid-grid">
+    <article class="pyramid-card reveal" style="--delay:0s">
+      <div class="phase-top"><span class="phase-num">01</span><span class="phase-time">0 – 20 min</span></div>
+      <h3>Opening <em>Spark</em></h3>
+      <p class="phase-notes">Pink Pepper CO₂ &middot; Bergamot Peel &middot; Violet Leaf</p>
+      <p>A crisp, dry snap of crushed pink berries lifted by cool green violet leaf—never sweet, immediately luminous.</p>
+      <div class="meter"><span>Projection</span><i style="--fill:82%"></i></div>
+    </article>
+
+    <article class="pyramid-card reveal" style="--delay:.12s">
+      <div class="phase-top"><span class="phase-num">02</span><span class="phase-time">20 min – 4 hrs</span></div>
+      <h3>Velvet <em>Heart</em></h3>
+      <p class="phase-notes">Florentine Orris Butter &middot; Night Iris &middot; Suede</p>
+      <p>Three-year aged iris rhizome unfolds like pressed violet petals on warm linen—cool, powdery, and quietly hypnotic.</p>
+      <div class="meter"><span>Depth</span><i style="--fill:94%"></i></div>
+    </article>
+
+    <article class="pyramid-card reveal" style="--delay:.24s">
+      <div class="phase-top"><span class="phase-num">03</span><span class="phase-time">4 – 12+ hrs</span></div>
+      <h3>Nocturne <em>Trail</em></h3>
+      <p class="phase-notes">Mysore Sandalwood &middot; White Musk &middot; Smoked Amber</p>
+      <p>Creamy sandalwood shavings and sheer skin musks anchor the composition, lingering softly on collars well into morning.</p>
+      <div class="meter"><span>Longevity</span><i style="--fill:96%"></i></div>
+    </article>
+  </div>
+</section>
+
+<section class="notebook reveal" id="notebook" aria-labelledby="book-title">
+  <div class="book-heading"><div><p class="book-kicker">From the blending bench</p><h2 id="book-title">Perfumer’s <em>notebook.</em></h2></div>
+  <p>Three raw materials, read in the order they unfold. Select a specimen to look more closely.</p></div>
+  <div class="folio">
+    <figure class="specimen-photo"><img id="specimen-photo" src="assets/pepper.jpg" alt="Wrinkled rose-coloured pepper berries" loading="lazy"><button id="magnify" aria-pressed="false">Magnify specimen</button></figure>
+    <div class="folio-text">
+      <div class="note-options" role="group" aria-label="Choose a material"><button data-material="0" aria-pressed="true">Pepper</button><button data-material="1" aria-pressed="false">Orris</button><button data-material="2" aria-pressed="false">Sandalwood</button></div>
+      <article aria-live="polite"><p id="note-phase" class="book-kicker">Opening note</p><h3 id="note-title">Pink pepper</h3><p id="note-story">Its papery shell suggests a brighter kind of spice. In this composition, that first flash of rose and citrus gives the powdery iris something crisp to open against.</p>
+      <dl><div><dt>Texture</dt><dd id="note-texture">Dry shell, sparkling edge</dd></div><div><dt>On the blotter</dt><dd id="note-pair">Look for the turn from rosy spice to cool powder.</dd></div></dl>
+      <a class="study-link" id="note-chapter" href="#notes">View the pepper study</a></article>
+    </div>
+  </div>
+</section>
+
+<section class="craft reveal" aria-labelledby="craft-title">
+  <div class="craft-head">
+    <p class="book-kicker">Object &amp; Material</p>
+    <h2 id="craft-title">Three details of <em>the flacon.</em></h2>
+  </div>
+  <div class="craft-grid">
+    <div class="craft-item reveal" style="--delay:0s">
+      <span class="craft-index">I</span>
+      <h3>Fluted Amethyst Crystal</h3>
+      <p>Cast with a heavy solid glass pedestal and architectural vertical pillars that bend light into dark violet valleys and sharp specular ribs.</p>
+    </div>
+    <div class="craft-item reveal" style="--delay:.12s">
+      <span class="craft-index">II</span>
+      <h3>Piano-Black Cap &amp; Atomizer</h3>
+      <p>A weighted, mirror-lacquered cylindrical stopper conceals a brushed silver micro-mist atomizer calibrated for a fine, even veil.</p>
+    </div>
+    <div class="craft-item reveal" style="--delay:.24s">
+      <span class="craft-index">III</span>
+      <h3>Unbleached Cotton Label</h3>
+      <p>Set flush into a smooth front recess, the textured ivory cotton paper carries crisp serif typography inspired by archival apothecary folios.</p>
+    </div>
+  </div>
+</section>
+
+<section class="edition reveal" aria-labelledby="edition-title">
+  <img src="assets/campaign.jpg" loading="lazy" alt="Iris Nocturne among purple iris blossoms on dark stone">
+  <div class="edition-copy">
+    <p class="book-kicker">Bottle design</p>
+    <h2 id="edition-title">Made for<br><em>the light.</em></h2>
+    <p>The flutes gather reflections at the shoulders. A smooth panel leaves room for the cotton label, while a mirror-black cap crowns the sculpted glass.</p>
+    <a class="study-link" href="#glass">Inspect the flacon</a>
+  </div>
+</section>
+
+<footer>
+  <span class="brand">Maison Orve</span>
+  <p>Iris Nocturne &middot; Extrait de Parfum &middot; Independent fragrance concept</p>
+  <a href="#fragrance">Return to the beginning ↑</a>
+</footer>
+<noscript><p>Iris Nocturne is a fragrance study in pink pepper, orris butter and sandalwood. Enable JavaScript to explore the rotating flacon.</p></noscript>
+</body></html>
